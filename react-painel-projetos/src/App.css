@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.cabecalho {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cabecalho h1 {
+  margin-bottom: 5px;
+}
+
+.secao {
+  margin-bottom: 30px;
+}
+
+.resumo {
+  display: flex;
+  gap: 15px;
+}
+
+.resumo-item {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.resumo-item h3 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.destaque {
+  border: 2px solid orange;
+}
+
+.estrela {
+  color: orange;
+  font-weight: bold;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 14px;
+  color: white;
+}
+
+.concluido {
+  background-color: green;
+}
+
+.desenvolvimento {
+  background-color: #e6a700;
+}
+
+.planejamento {
+  background-color: gray;
+}
+
+.tags {
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #dde6ff;
+  padding: 2px 8px;
+  border-radius: 5px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  .lista {
+    grid-template-columns: 1fr;
+  }
+
+  .resumo {
+    flex-direction: column;
+  }
+}
