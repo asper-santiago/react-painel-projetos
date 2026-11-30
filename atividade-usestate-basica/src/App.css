@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+button {
+  margin-right: 5px;
+}
+
+input {
+  margin-right: 5px;
+}
